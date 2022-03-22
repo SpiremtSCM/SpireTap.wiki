@@ -1,4 +1,5 @@
-### Wirings:
+### Wirings
+
 | Color | Symbol| Description 
 | :---: | :---: | :---------: 
 | Red   |  VCC  | 24VDC Power 
@@ -8,7 +9,8 @@
 | White	|  PR+  | Reversed Totalizer Pulse Output +
 | Brown |  PR-  | Reversed Totalizer Pulse Output -
 
-### LEDs:
+### LEDs
+
 | Color | Symbol| Description 
 | :---: | :---: | :---------: 
 | Yellow|   P-  | Reversed Totalizer Pulse Indicator
